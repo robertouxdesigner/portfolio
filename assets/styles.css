@@ -434,3 +434,47 @@ body{position:relative;}
   border-right:1px solid rgba(0,0,0,.07);
 }
 .project-thumb-link{display:block;}
+
+/* ---------- Hero monocromático (ref. Morflax) ---------- */
+.hero-mono{
+  --nav-h:73px;
+  position:relative;z-index:1;overflow:hidden;isolation:isolate;
+  height:clamp(620px,100svh,960px);
+  margin-top:calc(var(--nav-h) * -1); /* fundo passa por trás da navegação */
+  background:#96979b url("img_site/hero/bg-abstract.svg") center/cover no-repeat;
+  color:#fff;
+}
+.hero-wordmark{position:absolute;z-index:0;top:calc(var(--nav-h) + 4.4vw);left:24px;right:24px;margin:0;line-height:0;}
+.hero-wordmark svg{width:100%;height:auto;overflow:visible;}
+.hero-wordmark text{font-family:"Saira","Inter",sans-serif;font-weight:600;font-size:328px;letter-spacing:0;fill:#fff;}
+.hero-person{
+  position:absolute;z-index:1;bottom:-4px;left:50%;
+  height:84%;width:auto;max-width:none;aspect-ratio:1320/1200;
+  transform:translateX(-42%);pointer-events:none;
+}
+.hero-lead{
+  position:absolute;z-index:2;left:24px;
+  top:calc(var(--nav-h) + 4.4vw + (100vw - 48px) * .17 + 32px);
+  max-width:min(464px,34vw);margin:0;
+  font-family:"Instrument Sans",var(--font-text);font-weight:500;
+  font-size:24px;line-height:1.35;letter-spacing:-0.01em;
+  text-shadow:0 1px 12px rgba(0,0,0,.35);
+}
+.hero-cta{position:absolute;z-index:2;left:24px;bottom:64px;display:flex;flex-wrap:wrap;gap:16px;}
+.hero-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 32px;border-radius:var(--r-pill);
+  background:#fff;color:#171718;font-size:17px;font-weight:500;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);
+  transition:transform .15s ease,background .15s ease;
+}
+.hero-pill:hover{text-decoration:none;background:#f5f5f7;}
+.hero-pill:active{transform:scale(.96);}
+@media (max-width:900px),(max-aspect-ratio:1/1){
+  .hero-mono{height:clamp(640px,100svh,900px);}
+  .hero-wordmark{top:calc(var(--nav-h) + 32px);left:16px;right:16px;}
+  .hero-person{height:auto;width:min(155%,72svh);transform:translateX(-46%);}
+  .hero-lead{left:20px;right:20px;top:calc(var(--nav-h) + 32px + (100vw - 32px) * .17 + 16px);max-width:520px;font-size:19px;}
+  .hero-cta{left:16px;right:16px;bottom:24px;justify-content:center;gap:12px;}
+  .hero-pill{padding:12px 22px;font-size:16px;}
+}
