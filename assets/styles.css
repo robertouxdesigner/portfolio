@@ -426,13 +426,6 @@ footer{background:var(--color-canvas-parchment);color:var(--color-ink-muted-80);
 /* ---------- Hero effects (assets/hero-fx.js) ---------- */
 @media (hover:hover) and (pointer:fine){html.fx-cursor,html.fx-cursor *{cursor:none !important;}}
 .hero-watermark,.portrait-oval,.portrait-oval img{will-change:transform;}
-/* 24-column vertical guides, 7% black, top of page down to .marquee-band (height set by JS) */
-body{position:relative;}
-.grid-lines{
-  position:absolute;top:0;left:24px;right:24px;z-index:0;pointer-events:none;
-  background:repeating-linear-gradient(to right,rgba(0,0,0,.07) 0 1px,transparent 1px calc(100% / 24));
-  border-right:1px solid rgba(0,0,0,.07);
-}
 .project-thumb-link{display:block;}
 
 /* ---------- Hero monocromático (ref. Morflax) ---------- */
@@ -502,3 +495,20 @@ body{position:relative;}
   .nav-wrap{padding-left:8px;padding-right:8px;}
   .nav{padding-left:8px;padding-right:8px;}
 }
+
+/* ---------- Parallax entre seções ---------- */
+/* A hero fica presa e o restante da página desliza por cima dela */
+.hero-mono{position:sticky;top:0;}
+.after-hero{position:relative;z-index:2;background:#fff;border-radius:32px 32px 0 0;overflow:clip;box-shadow:0 -16px 40px rgba(0,0,0,.08);}
+
+/* Visual da hero e dos indicadores */
+/* fundo mais claro */
+.hero-mono{background:linear-gradient(rgba(255,255,255,.68),rgba(255,255,255,.68)),url("img_site/hero/bg-abstract.svg") center/cover no-repeat,#f1f1f2;color:#171718;}
+/* título serifado (similar à Tiempos Headline) */
+.hero-wordmark text{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-optical-sizing:auto;fill:rgba(29,29,31,0.55);}
+.hero-lead{text-shadow:none;color:#5e5e5e;}
+.hero-pill{border:1px solid rgba(0,0,0,.1);}
+
+/* indicadores: mesma fonte do título */
+.stat-num{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-optical-sizing:auto;}
+@media (min-width:901px){.stat-num{font-size:60px;line-height:1.1;}}

@@ -32,17 +32,6 @@
   }
 
 
-  /* ---------- 24-column guide lines: from the very top of the page down to the marquee band ---------- */
-  var band = document.querySelector('.marquee-band');
-  if (band) {
-    var gl = document.createElement('div');
-    gl.className = 'grid-lines'; gl.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(gl);
-    var fit = function () { gl.style.height = (band.getBoundingClientRect().top + scrollY) + 'px'; };
-    fit(); addEventListener('resize', fit); addEventListener('load', fit);
-    if (window.ResizeObserver) new ResizeObserver(fit).observe(document.body);
-  }
-
   /* ---------- Arrow cursor ---------- */
   var cv = document.createElement('canvas');
   cv.setAttribute('aria-hidden', 'true');
