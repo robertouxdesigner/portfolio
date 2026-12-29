@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal PF: serviços e indicadores — Beto</title>
+<meta name="description" content="Case study: Portal PF, a services platform with indicator dashboards that show where the process stalls.">
+<link rel="icon" href="../assets/img_site/5b94b68947f8b548e93e77e9ae76bd9188ecc7c8.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/portal-pf.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="nav-wrap">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="../index.html" aria-label="Beto — home">
+      <img src="../assets/img_site/5b94b68947f8b548e93e77e9ae76bd9188ecc7c8.png" alt="" width="22" height="22">
+      <span lang="en">I'm Beto.</span>
+      <span lang="pt">Sou o Beto.</span>
+    </a>
+    <div class="nav-links">
+      <a href="../about.html"><span lang="en">About me</span><span lang="pt">Sobre mim</span></a>
+      <a href="../index.html#work"><span lang="en">Work</span><span lang="pt">Trabalhos</span></a>
+    </div>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="pt" aria-pressed="true" aria-label="Português (Brasil)" title="Português"><span aria-hidden="true">🇧🇷</span></button>
+        <button type="button" data-set-lang="en" aria-pressed="false" aria-label="English" title="English"><span aria-hidden="true">🇺🇸</span></button>
+      </div>
+      <a class="nav-cta" href="../index.html#contact">
+        <span lang="en">Talk to me</span>
+        <span lang="pt">Fale comigo</span>
+      </a>
+    </div>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- Case hero -->
+  <section class="tile case-hero" style="background-image:url('../assets/img_site/452643df64a69fa91400eba565157c032334b692.jpg');">
+    <div class="tile-inner tile-narrow">
+      <p class="eyebrow"><span lang="en">Case study</span><span lang="pt">Case</span></p>
+      <h1><span lang="en">Portal PF: services and indicators</span><span lang="pt">Portal PF: serviços e indicadores</span></h1>
+    </div>
+  </section>
+
+  <!-- Goal -->
+  <section class="tile tile-light case-goal">
+    <div class="tile-inner tile-narrow">
+      <a class="back-link" href="../index.html#work" style="display:inline-flex;margin-bottom:var(--sp-xl);">← <span lang="en">Back</span><span lang="pt">Voltar</span></a>
+      <p class="eyebrow"><span lang="en">Goal</span><span lang="pt">Objetivo</span></p>
+      <p class="case-summary"><span lang="en">Portal PF brings the Federal Police's services into one place, starting with Firearms: citizens apply through gov.br, officers analyze and decide, and administrators configure each service with versioning.</span><span lang="pt">O Portal PF reúne os serviços da Polícia Federal em um só lugar, começando por Armas: o cidadão solicita pelo gov.br, o servidor analisa e decide, e a administração configura cada serviço com versionamento.</span></p>
+      <p class="case-summary"><span lang="en">What was missing was a single view for whoever manages the process. The goal: turn a high volume of requests into indicators that answer, at a glance, where the flow stalls.</span><span lang="pt">O que faltava era uma visão única para quem gere o processo. O objetivo: transformar um alto volume de solicitações em indicadores que respondem, de relance, onde o fluxo trava.</span></p>
+    </div>
+  </section>
+
+  <!-- Overview / meta -->
+  <section class="tile tile-light case-overview">
+    <div class="tile-inner tile-narrow">
+      <dl class="case-meta">
+        <div>
+          <dt><span lang="en">Overview</span><span lang="pt">Visão geral</span></dt>
+          <dd><span lang="en">I started from the conceptual mapping (Lean Inception): actors, the request state machine, opening and analysis flows, versioned service management and the form builder. On that base I designed the dashboards: stock against the deadline goal, status, most requested services, map by state and an immediate attention panel.</span><span lang="pt">Parti do mapeamento conceitual (Lean Inception): atores, a máquina de estados da solicitação, os fluxos de abertura e análise, a gestão versionada de serviços e o construtor de formulários. Sobre essa base desenhei os painéis: estoque frente à meta de prazo, status, serviços mais demandados, mapa por UF e um painel de atenção imediata.</span></dd>
+        </div>
+        <div>
+          <dt><span lang="en">Role</span><span lang="pt">Papel</span></dt>
+          <dd><span lang="en">Product Designer. Discovery, flows, interface design, components and documentation for development.</span><span lang="pt">Product Designer. Discovery, fluxos, design de interface, componentes e documentação para o desenvolvimento.</span></dd>
+        </div>
+        <div>
+          <dt><span lang="en">Impact</span><span lang="pt">Impacto</span></dt>
+          <dd><span lang="en">One panel with cascading filters by theme, service, status, state and unit. Managers see stock, average time and the share within the goal first, then drill down to the service that needs attention.</span><span lang="pt">Um painel com filtros em cascata por tema, serviço, status, UF e unidade. O gestor vê primeiro estoque, tempo médio e percentual dentro da meta, e só depois desce até o serviço que pede atenção.</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Mockup -->
+  <section class="tile tile-parchment" aria-label="Mockup">
+    <div class="tile-inner">
+      <p class="eyebrow" style="text-align:center;"><span lang="en">Requests panel</span><span lang="pt">Painel de Solicitações</span></p>
+      <div class="pf-stage">
+        <div class="pf-laptop" data-pf-laptop>
+          <div class="pf-lid"><div class="pf-screen">
+            <img src="../assets/img_site/project-portal-pf/painel-solicitacoes-mockup.png" alt="Portal PF requests panel in dark mode, with a gauge showing 20,014 requests in progress" width="1597" height="1254">
+          </div></div>
+          <div class="pf-base" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="pf-stats">
+        <div class="pf-stat"><b data-count="9">9</b><span><span lang="en">profiles and actors</span><span lang="pt">perfis e atores</span></span></div>
+        <div class="pf-stat"><b data-count="8">8</b><span><span lang="en">request states</span><span lang="pt">estados da solicitação</span></span></div>
+        <div class="pf-stat"><b data-count="5">5</b><span><span lang="en">opening steps</span><span lang="pt">etapas de abertura</span></span></div>
+        <div class="pf-stat"><b data-count="13">13</b><span><span lang="en">external integrations</span><span lang="pt">integrações externas</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full page scrolling inside a browser -->
+  <section class="pf-scroll" data-pf-scroll aria-label="Full page / Página inteira">
+    <div class="pf-scroll-pin">
+      <div class="pf-scroll-head">
+        <p class="eyebrow"><span lang="en">The whole page</span><span lang="pt">A página inteira</span></p>
+        <p><span lang="en">Keep scrolling: the screen moves with you.</span><span lang="pt">Continue rolando: a tela acompanha você.</span></p>
+      </div>
+      <div class="pf-browser">
+        <div class="pf-bar" aria-hidden="true"><i></i><i></i><i></i><span>Portal PF · <span lang="en">Requests panel</span><span lang="pt">Painel de Solicitações</span></span></div>
+        <div class="pf-view" data-pf-view><img src="../assets/img_site/project-portal-pf/painel-completo.jpg" alt="Full requests panel page: gauge, indicator cards, charts, ranking by unit and reading notes" width="1512" height="5339" loading="lazy"></div>
+      </div>
+      <div class="pf-meter" aria-hidden="true"><i data-pf-meter></i></div>
+    </div>
+  </section>
+
+  <!-- Carousel -->
+  <section class="tile tile-light">
+    <div class="tile-inner">
+      <p class="eyebrow"><span lang="en">Screens</span><span lang="pt">Telas</span></p>
+      <div class="pf-carousel" data-pf-carousel role="region" aria-roledescription="carousel" aria-label="Screens / Telas">
+        <div class="pf-track" tabindex="0">
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="1 / 6" data-title='<span lang="en">Indicators — default view</span><span lang="pt">Indicadores — visão padrão</span>' data-text='<span lang="en">Theme filters, period balance and monthly evolution on one screen.</span><span lang="pt">Filtros por tema, balanço do período e evolução mensal numa única tela.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-01-indicadores.jpg" alt="Indicators dashboard with period balance, status cards and monthly evolution chart" width="1500" height="937" loading="lazy">
+          </figure>
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="2 / 6" data-title='<span lang="en">Theme: Firearms</span><span lang="pt">Tema: Armas</span>' data-text='<span lang="en">Services become shortcuts that slice every indicator below.</span><span lang="pt">Os serviços viram atalhos que recortam todos os indicadores abaixo.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-02-temas-armas.jpg" alt="Firearms theme with service shortcuts and a table of average analysis time per unit" width="1500" height="937" loading="lazy">
+          </figure>
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="3 / 6" data-title='<span lang="en">Requests panel — stock and deadline</span><span lang="pt">Painel de Solicitações — estoque e prazo</span>' data-text='<span lang="en">The share of requests within the deadline goal takes the center of the screen.</span><span lang="pt">O percentual dentro da meta de prazo ocupa o centro da tela.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-03-painel-estoque.jpg" alt="Requests panel with a gauge showing the percentage of requests within the deadline goal" width="1500" height="937" loading="lazy">
+          </figure>
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="4 / 6" data-title='<span lang="en">Distribution by unit</span><span lang="pt">Distribuição por unidade</span>' data-text='<span lang="en">State ranking, route map between regional offices and stock per service.</span><span lang="pt">Ranking por UF, mapa de rotas entre superintendências e estoque por serviço.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-04-painel-unidades.jpg" alt="Ranking by state, regional office route map and stock per service" width="1500" height="937" loading="lazy">
+          </figure>
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="5 / 6" data-title='<span lang="en">Most requested services and immediate attention</span><span lang="pt">Serviços mais demandados e atenção imediata</span>' data-text='<span lang="en">A predictive panel highlights the three services that need a decision first.</span><span lang="pt">Um painel preditivo destaca os três serviços que pedem decisão primeiro.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-05-servicos-atencao.jpg" alt="Most requested services cards and the immediate attention panel with three alerts" width="1500" height="937" loading="lazy">
+          </figure>
+          <figure class="pf-slide" role="group" aria-roledescription="slide" aria-label="6 / 6" data-title='<span lang="en">SINARM — processes and stock</span><span lang="pt">SINARM — processos e acervos</span>' data-text='<span lang="en">A denser variation for the weapons team, with tables, stage funnels and ranking by unit.</span><span lang="pt">Uma variação mais densa para a equipe de armas, com tabelas, funil por etapa e ranking por unidade.</span>'>
+            <img src="../assets/img_site/project-portal-pf/slide-06-sinarm.jpg" alt="SINARM panel with KPI cards, stage table and charts" width="1500" height="937" loading="lazy">
+          </figure>
+        </div>
+        <div class="pf-controls">
+          <button class="pf-arrow" type="button" data-dir="-1" aria-label="Anterior / Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="pf-dots"><button type="button" data-i="0" aria-label="1"></button><button type="button" data-i="1" aria-label="2"></button><button type="button" data-i="2" aria-label="3"></button><button type="button" data-i="3" aria-label="4"></button><button type="button" data-i="4" aria-label="5"></button><button type="button" data-i="5" aria-label="6"></button></div>
+          <span class="pf-count" aria-hidden="true">01 / 06</span>
+          <button class="pf-arrow" type="button" data-dir="1" aria-label="Próximo / Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <p class="pf-caption" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Up next -->
+  <section class="tile tile-parchment">
+    <div class="tile-inner tile-narrow">
+      <p class="eyebrow"><span lang="en">Up next</span><span lang="pt">Próximos</span></p>
+      <ul class="case-next">
+        <li><a href="../index.html#work"><span lang="en">All works</span><span lang="pt">Todos os trabalhos</span></a></li>
+        <li><a href="sigecon-contract-management.html">SIGECON: Contract lifecycle management <small>Petrobras</small></a></li>
+        <li><a href="intelligent-road-sign-management.html">Intelligent Road Sign Management <small>Hellius</small></a></li>
+      </ul>
+      <div style="margin-top:var(--sp-xl);">
+        <a class="btn-primary" href="../index.html#contact"><span lang="en">Talk to me</span><span lang="pt">Fale comigo</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span lang="en">I'm Beto.</span><span lang="pt">Sou o Beto.</span>
+        <p><span lang="en">Product design, with pride.</span><span lang="pt">Product design, com orgulho.</span></p>
+      </div>
+      <div class="footer-col">
+        <h4><span lang="en">Site</span><span lang="pt">Site</span></h4>
+        <ul>
+          <li><a href="../about.html"><span lang="en">About</span><span lang="pt">Sobre</span></a></li>
+          <li><a href="../index.html#work"><span lang="en">Work</span><span lang="pt">Trabalhos</span></a></li>
+          <li><a href="../index.html#contact"><span lang="en">Contact</span><span lang="pt">Contato</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span lang="en">Contact</span><span lang="pt">Contato</span></h4>
+        <ul>
+          <li><a href="mailto:robertomaga3@gmail.com">robertomaga3@gmail.com</a></li>
+          <li><a href="https://wa.me/5571999228620" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span lang="en">Social</span><span lang="pt">Redes</span></h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/robertodesigner/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Roberto Magalhães da Silva. <span lang="en">All rights reserved.</span><span lang="pt">Todos os direitos reservados.</span></span>
+      <span><span lang="en">Made with care.</span><span lang="pt">Feito com cuidado.</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/i18n.js"></script>
+<script src="../assets/portal-pf.js"></script>
+
+</body>
+</html>
