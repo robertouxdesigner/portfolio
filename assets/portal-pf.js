@@ -5,12 +5,6 @@
 
   /* ---------- Notebook abrindo conforme entra na tela ---------- */
   var laptop = document.querySelector('[data-pf-laptop]');
-  /* ---------- Página inteira rolando no navegador ---------- */
-  var box = document.querySelector('[data-pf-scroll]');
-  var view = box && box.querySelector('[data-pf-view]');
-  var pic = view && view.querySelector('img');
-  var meter = box && box.querySelector('[data-pf-meter]');
-
   function frame() {
     if (laptop) {
       var r = laptop.getBoundingClientRect();
@@ -18,20 +12,12 @@
       p = 1 - Math.pow(1 - p, 3);
       laptop.style.setProperty('--p', p.toFixed(3));
     }
-    if (box && pic && !reduce) {
-      var b = box.getBoundingClientRect();
-      var t = clamp(-b.top / Math.max(1, b.height - innerHeight), 0, 1);
-      var max = Math.max(0, pic.offsetHeight - view.clientHeight);
-      pic.style.transform = 'translate3d(0,' + (-t * max).toFixed(1) + 'px,0)';
-      if (meter) meter.style.width = (t * 100).toFixed(1) + '%';
-    }
   }
   var ticking = false;
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; frame(); }); } }
   addEventListener('scroll', req, { passive: true });
   addEventListener('resize', req);
   addEventListener('load', req);
-  if (pic) pic.addEventListener('load', req);
   frame();
 
   /* ---------- Contadores ---------- */
